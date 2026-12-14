@@ -9,7 +9,7 @@ locals {
   ssc_enabled            = var.tls
 
   bases = {
-    immich  = "ubuntu@24.04"
+    immich  = "ubuntu@26.04"
     traefik = "ubuntu@26.04"
     ssc     = "ubuntu@24.04"
     otelcol = "ubuntu@26.04"
